@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Awesome Open-Source Games</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1>🎮 Awesome Open-Source Games</h1>
+      <p class="subtitle">GitHub 上最优秀的开源游戏项目合集</p>
+      <div class="stats-bar" id="stats-bar">
+        <span class="stat">加载中...</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 过滤器 -->
+    <section class="filters">
+      <div class="filter-group">
+        <input type="text" id="search-input" placeholder="搜索游戏名称、描述..." />
+      </div>
+      <div class="filter-group">
+        <select id="lang-filter">
+          <option value="">所有语言</option>
+        </select>
+        <select id="genre-filter">
+          <option value="">所有类型</option>
+        </select>
+        <select id="category-filter">
+          <option value="">所有分类</option>
+          <option value="elite">🏆 顶级</option>
+          <option value="notable">⭐ 优秀</option>
+          <option value="solid">🔥 优质</option>
+          <option value="gem">🌱 亮点</option>
+        </select>
+        <select id="multiplayer-filter">
+          <option value="">联机：不限</option>
+          <option value="true">✅ 支持联机</option>
+          <option value="false">❌ 单人</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <button id="reset-btn" class="btn btn-secondary">重置筛选</button>
+        <span class="result-count" id="result-count"></span>
+      </div>
+    </section>
+
+    <!-- 游戏卡片网格 -->
+    <section class="grid" id="game-grid"></section>
+  </main>
+
+  <footer>
+    <p>
+      <a href="https://github.com/topics/game" target="_blank">GitHub Topic: Game</a>
+      &nbsp;·&nbsp;
+      <a href="../data/games.json" target="_blank">数据源 (JSON)</a>
+    </p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
